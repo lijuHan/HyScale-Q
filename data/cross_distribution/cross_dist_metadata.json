@@ -1,0 +1,67 @@
+{
+  "description": "跨分布化学分子性质预测测试集",
+  "datasets": {
+    "metal_complexes": {
+      "count": 38,
+      "description": "含过渡金属的配合物和有机金属化合物",
+      "metal_types": [
+        "Cu",
+        "Pt",
+        "Ru",
+        "Ti",
+        "W",
+        "Pd",
+        "Co",
+        "Eu",
+        "Fe",
+        "Mo",
+        "V",
+        "Tc",
+        "Re",
+        "Rh",
+        "Mn",
+        "Zn",
+        "Cr",
+        "Ni",
+        "Os"
+      ],
+      "categories": [
+        "porphyrin",
+        "lanthanide",
+        "mof",
+        "coordination",
+        "metallocene",
+        "carbonyl",
+        "organometallic"
+      ]
+    },
+    "large_molecules": {
+      "count": 39,
+      "description": "分子量>250、>9个重原子的复杂有机分子",
+      "categories": [
+        "ester",
+        "halogenated",
+        "macrocycle",
+        "macrolide",
+        "peptide",
+        "conjugated",
+        "drug",
+        "energetic",
+        "natural_product",
+        "steroid",
+        "carbohydrate",
+        "pah",
+        "heterocycle",
+        "heteroelement"
+      ]
+    }
+  },
+  "properties": [
+    "mu",
+    "alpha",
+    "homo",
+    "lumo",
+    "gap"
+  ],
+  "total_samples": 77
+}

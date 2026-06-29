@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+*.env.local
+
+# Outputs (generated experiment results)
+outputs/*
+!outputs/.gitkeep
+
+# Data (large files - keep only small JSONL)
+data/models/*.joblib
+data/qm9.csv
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
